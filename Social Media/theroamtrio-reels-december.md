@@ -23,7 +23,7 @@ Save this for your Christmas day out 📌 Which one would your little one love m
 #LondonChristmas #ChristmasLightsLondon #TravelWithToddler #FamilyTravel #MalayaliTravellers
 
 ### Edinburgh
-One day in Edinburgh with a toddler, and most of it is free 🏴󠁧󠁢󠁳󠁣󠁴󠁿
+One day in Edinburgh with a toddler, and most of it is free 🏰
 National Museum of Scotland (free entry and a dinosaur) → the Royal Mile and its bagpipes → Princes Street Gardens under the castle → a Lothian bus (under-5s ride free) → sunset on Calton Hill.
 Save this for your Edinburgh trip 📌 Have you been with little ones? 👇
 #EdinburghWithKids #TravelWithToddler #FamilyTravel #ScotlandTravel #MalayaliTravellers
@@ -39,7 +39,7 @@ Save this for your next family flight 📌 What's your best toddler flying tip? 
 #FlyingWithToddler #TravelWithToddler #FamilyTravel #TravelTips #MalayaliTravellers
 
 ### Cardiff
-One day in Cardiff with a toddler, and most of it is free 🏴󠁧󠁢󠁷󠁬󠁳󠁿
+One day in Cardiff with a toddler, and most of it is free 🐉
 The Animal Wall by the castle → National Museum Cardiff (free, with dinosaurs) → run around Bute Park → the golden dome at Cardiff Bay → sunset at the little Norwegian Church.
 Save this for your Cardiff trip 📌 Which stop first? 👇
 #CardiffWithKids #VisitWales #TravelWithToddler #FamilyTravel #MalayaliTravellers
@@ -51,7 +51,7 @@ Save this for your Kerala trip 📌 Where would you add? 👇
 #KeralaTourism #GodsOwnCountry #TravelWithToddler #FamilyTravel #MalayaliTravellers
 
 ## Posting
-Status: scheduled (option A, approved 1 Dec 2026). Each reel is hosted on a temporary Picsart link, and a scheduled task in the Claude session publishes it at 18:30 UK via Windsor (create_video_post).
+Status: scheduled (option A, approved 1 Dec 2026). Five reels were re-rendered with a bigger family; London is unchanged (v4). Each reel is hosted on a temporary Picsart link, and a scheduled task in the Claude session publishes it at 18:30 UK via Windsor (create_video_post).
 If a link has expired by posting time, the session re-uploads the local file first.
 
 | Date | Reel | Permalink |
