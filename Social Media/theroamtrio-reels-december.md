@@ -51,7 +51,14 @@ Save this for your Kerala trip 📌 Where would you add? 👇
 #KeralaTourism #GodsOwnCountry #TravelWithToddler #FamilyTravel #MalayaliTravellers
 
 ## Posting
-Nothing has been posted. Instagram needs each video at a public URL. Options:
-A) Picsart temporary link (needs upload.picsart.com allowed in the environment).
-B) You post manually from the preview files.
-C) Public GitHub (the repo is public, so not recommended).
+Status: scheduled (option A, approved 1 Dec 2026). Each reel is hosted on a temporary Picsart link, and a scheduled task in the Claude session publishes it at 18:30 UK via Windsor (create_video_post).
+If a link has expired by posting time, the session re-uploads the local file first.
+
+| Date | Reel | Permalink |
+|---|---|---|
+| Wed 2 Dec | London | pending |
+| Fri 4 Dec | Christmas lights | pending |
+| Sun 6 Dec | Edinburgh | pending |
+| Tue 8 Dec | Flying with a toddler | pending |
+| Thu 10 Dec | Cardiff | pending |
+| Sat 12 Dec | Kerala | pending |
