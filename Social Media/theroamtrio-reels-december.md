@@ -63,7 +63,7 @@ If a link has expired by posting time, the session re-uploads the local file fir
 | Thu 10 Dec | Cardiff | pending |
 | Sat 12 Dec | Kerala | pending |
 
-## Batch 2 (awaiting approval)
+## Batch 2 (approved 2 Dec 2026, scheduled)
 
 Five more reels in the same style. Proposed dates (all 18:30 UK):
 
@@ -88,7 +88,7 @@ Save this for your Oxford trip 📌 Have you taken little ones to Oxford? 👇
 #OxfordWithKids #VisitOxford #TravelWithToddler #FamilyTravel #MalayaliTravellers
 
 ### Lake District
-The Lake District with a toddler: an easy, gentle plan 🏞️
+The Lake District with a toddler: an easy, gentle plan ⛵
 A cruise on Windermere (the big boat is a hit) → Peter Rabbit at the World of Beatrix Potter in Bowness → the flat, pushchair-friendly path around Tarn Hows → Grasmere gingerbread → skimming stones by the lake.
 Save this for your Lakes trip 📌 What would you add? 👇
 #LakeDistrict #UKFamilyDaysOut #TravelWithToddler #FamilyTravel #MalayaliTravellers
@@ -108,3 +108,14 @@ Packing for a trip with a toddler? Here's what we never forget 🧳
 5. A few small new toys, saved for the journey
 Save this before your next trip 📌 What's on your must-pack list? 👇
 #PackingTips #TravelWithToddler #FamilyTravel #TravelTips #MalayaliTravellers
+
+### Batch 2 posting
+Each reel is hosted on a temporary Picsart link and published at 18:30 UK by a scheduled task in the Claude session, the same way as batch 1.
+
+| Date | Reel | Permalink |
+|---|---|---|
+| Mon 14 Dec | York | pending |
+| Wed 16 Dec | Oxford | pending |
+| Fri 18 Dec | Lake District | pending |
+| Sun 20 Dec | Bath | pending |
+| Tue 22 Dec | Packing with a toddler | pending |
