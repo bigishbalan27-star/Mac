@@ -58,7 +58,7 @@ If a link has expired by posting time, the session re-uploads the local file fir
 |---|---|---|
 | Wed 2 Dec | London | https://www.instagram.com/reel/DgdNI5NhJh8/ |
 | Fri 4 Dec | Christmas lights | https://www.instagram.com/reel/DgiWmGDg9kN/ |
-| Sun 6 Dec | Edinburgh | pending |
+| Sun 6 Dec | Edinburgh | https://www.instagram.com/reel/DgngKYMBaGi/ |
 | Tue 8 Dec | Flying with a toddler | pending |
 | Thu 10 Dec | Cardiff | pending |
 | Sat 12 Dec | Kerala | pending |
