@@ -1,0 +1,68 @@
+{
+  "id": "02dd7257ef2f428aaa1d2e10f7ef3d24",
+  "ownerId": "acct_73224b2aade045d78cd993aff7b9baf7",
+  "metadata": {
+    "@type": "type.worldlabs.ai/wlt.marble.v2.images2PosedRGBD.metadata",
+    "state": "SUCCEEDED",
+    "status": "SUCCEEDED",
+    "surface": "DEVELOPER_API",
+    "task": "images2PosedRGBD",
+    "taskVersion": "v1"
+  },
+  "done": true,
+  "error": null,
+  "expiresAtSecs": null,
+  "createdAtSecs": 1796697938,
+  "response": {
+    "frames": [
+      {
+        "camera": {
+          "extrinsics": {
+            "coordinateSystem": "rub",
+            "position": [
+              0.0,
+              4.035522937774658,
+              0.0
+            ],
+            "quaternion": [
+              0.012254577762588207,
+              0.00008441646391861701,
+              -0.006887884866359436,
+              0.9999011827374689
+            ]
+          },
+          "intrinsics": {
+            "cx": 640.0,
+            "cy": 360.5,
+            "fx": 893.3741455078125,
+            "fy": 893.8981323242188,
+            "height": 720,
+            "width": 1280
+          }
+        },
+        "centroidWorld": [
+          -1.9930907487869263,
+          0.0,
+          -36.35035705566406
+        ],
+        "depth": {
+          "confidenceAsset": {
+            "assetId": "asset_4d94f8db72cffacf3eb2b29fc000af28",
+            "url": "https://storage.googleapis.com/wlt-marble-outputs-prod/us1/acct_73224b2aade045d78cd993aff7b9baf7/proj_fa55828bd3364c7f9bd816c60cfd63ad/asset_4d94f8db72cffacf3eb2b29fc000af28"
+          },
+          "depthAsset": {
+            "assetId": "asset_58761682d1d44969f0454447d8de33bd",
+            "url": "https://storage.googleapis.com/wlt-marble-outputs-prod/us1/acct_73224b2aade045d78cd993aff7b9baf7/proj_fa55828bd3364c7f9bd816c60cfd63ad/asset_58761682d1d44969f0454447d8de33bd"
+          }
+        },
+        "imageAsset": {
+          "assetId": "asset_71e36db4f6ead407bd4eb4802803b032",
+          "url": "https://storage.googleapis.com/wlt-marble-outputs-prod/us1/acct_73224b2aade045d78cd993aff7b9baf7/proj_fa55828bd3364c7f9bd816c60cfd63ad/asset_71e36db4f6ead407bd4eb4802803b032"
+        },
+        "maskAsset": null
+      }
+    ],
+    "poseRefinementAccepted": null
+  },
+  "name": "accounts/acct_73224b2aade045d78cd993aff7b9baf7/projects/proj_fa55828bd3364c7f9bd816c60cfd63ad/operations/02dd7257ef2f428aaa1d2e10f7ef3d24"
+}
