@@ -1,39 +1,39 @@
 1
-00:00:00,150 --> 00:00:04,129
+00:00:00,150 --> 00:00:05,029
 Want cheap flights? Let Claude check the prices for you.
 
 2
-00:00:04,379 --> 00:00:09,065
+00:00:05,529 --> 00:00:10,053
 First, tell Claude your trip. Where from, where to, and which month.
 
 3
-00:00:09,315 --> 00:00:14,000
+00:00:10,553 --> 00:00:16,050
 Say how flexible you are. Any day in the month is fine.
 
 4
-00:00:14,250 --> 00:00:19,641
+00:00:16,550 --> 00:00:21,202
 Give it your top price. Only tell me if it is lower than this.
 
 5
-00:00:19,891 --> 00:00:23,871
-Next, tell Claude where to look. Google Flights, Skyscanner, Kayak.
+00:00:21,702 --> 00:00:27,137
+Next, tell Claude where to look. Google Flights, Skyscanner, and Kayak.
 
 6
-00:00:24,121 --> 00:00:28,100
+00:00:27,637 --> 00:00:30,308
 Then connect your email, so the alert comes to you.
 
 7
-00:00:28,350 --> 00:00:33,388
+00:00:30,808 --> 00:00:35,039
 Now make it a scheduled task. Ask Claude to run it every morning.
 
 8
-00:00:33,638 --> 00:00:37,971
-Claude writes down each price, so it can see the drop.
+00:00:35,539 --> 00:00:39,617
+Claude writes down every price, so it can see the drop.
 
 9
-00:00:38,221 --> 00:00:44,318
+00:00:40,117 --> 00:00:46,191
 Run it once to test. Then relax. It will message you when the price is lovely.
 
 10
-00:00:44,568 --> 00:00:48,194
+00:00:46,691 --> 00:00:50,431
 Family is first. Save this for your next holiday.
