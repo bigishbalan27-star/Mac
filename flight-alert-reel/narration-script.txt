@@ -1,0 +1,10 @@
+[  0.0s] Want cheap flights? Let Claude check the prices for you.
+[  4.2s] First, tell Claude your trip. Where from, where to, and which month.
+[  9.2s] Say how flexible you are. Any day in the month is fine.
+[ 14.1s] Give it your top price. Only tell me if it is lower than this.
+[ 19.7s] Next, tell Claude where to look. Google Flights, Skyscanner, Kayak.
+[ 24.0s] Then connect your email, so the alert comes to you.
+[ 28.2s] Now make it a scheduled task. Ask Claude to run it every morning.
+[ 33.5s] Claude writes down each price, so it can see the drop.
+[ 38.1s] Run it once to test. Then relax. It will message you when the price is lovely.
+[ 44.4s] Family is first. Save this for your next holiday.
